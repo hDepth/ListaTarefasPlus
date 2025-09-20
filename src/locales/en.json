@@ -1,0 +1,10 @@
+{
+  "login": "Login",
+  "email": "Email",
+  "password": "Password",
+  "tasks": "Tasks",
+  "add_task": "Add Task",
+  "title": "Title",
+  "description": "Description",
+  "save": "Save"
+}

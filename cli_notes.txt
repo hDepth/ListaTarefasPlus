@@ -1,0 +1,4 @@
+Notas rápidas:
+- Substitua src/services/firebase.js com suas credenciais do Firebase.
+- Use 'expo start' para rodar.
+- Para adicionar Google Sign-In, configure o provedor no Firebase Console e implemente com Expo Google authentication ou firebase.auth().signInWithPopup (web) / expo-google-auth-session para mobile.
